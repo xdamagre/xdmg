@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — david martínez</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      overflow: auto;
+    }
+
+    .cv-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      padding-top: 60px;
+    }
+
+    .cv-col {
+      padding: 40px 40px 120px;
+      color: white;
+      font-size: 14px;
+      line-height: 1.7;
+      letter-spacing: -0.01em;
+    }
+
+    .cv-col + .cv-col {
+      border-left: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .cv-col p {
+      margin-bottom: 1em;
+    }
+
+    .cv-col a {
+      color: white;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .cv-lang {
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 24px;
+    }
+
+    header .left,
+    header .right {
+      pointer-events: auto;
+    }
+
+    @media (max-width: 640px) {
+      .cv-columns {
+        grid-template-columns: 1fr;
+      }
+      .cv-col + .cv-col {
+        border-left: none;
+        border-top: 1px solid rgba(255,255,255,0.15);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="left" onclick="window.location.href='index.html'" style="cursor:pointer">david martínez</div>
+  <div class="right" onclick="history.back()" style="cursor:pointer">← back</div>
+</header>
+
+<div class="cv-columns">
+
+  <!-- ENGLISH -->
+  <div class="cv-col">
+    <div class="cv-lang">(en)</div>
+
+    <p>Curriculum Vitae</p>
+
+    <p>David Martínez Gregorio. 637 22 10 84. <a href="mailto:xdamagre@gmail.com">xdamagre@gmail.com</a>. Sabadell, Barcelona, Spain. <a href="https://instagram.com/xdamagre" target="_blank">@xdamagre</a>. Born 10.02.2006.</p>
+
+    <p>Student of Industrial Design and Product Development Engineering at UPC, with experience in graphic design and digital creation. I stand out for my creativity and ability to solve problems. Interested in product development, 3D design, graphic design, and the integration of technology into creative processes.</p>
+
+    <p>Education</p>
+
+    <p>2024 — present. Industrial Design and Product Development Engineering, Universitat Politècnica de Catalunya (UPC). Acquiring knowledge in product design, 3D modeling, innovation, and sustainable development, with a strong technical and creative component.</p>
+
+    <p>2022 — 2024. Technological Baccalaureate, Sagrada Família Sabadell. Applied mathematics, technical drawing, and scientific challenges. Final average grade: 9.25/10. University entrance exam grade: 12.854/14.</p>
+
+    <p>Work experience</p>
+
+    <p>2020 — 2023. International Concept Artist and Graphic Designer, Freelance. Corporate design, digital art creation, and concept art for video games. Clients from Spain, Latin America, and the United States.</p>
+
+    <p>2023. Assistant Organizer at Sports Events, JAS Joventut Atlètica de Sabadell. Organization of athletics competitions. Setup and dismantling, access control for press and information assistance for attendees.</p>
+
+    <p>2024 — present. Teacher and Educational Robotics Instructor, TbKids Sant Cugat. Technology teacher for children. Educational workshops with LEGO Mindstorms EV3 and block programming. Development of STEAM skills through practical and creative projects. Teaching Roblox Studio and Minecraft as tools for video game creation and basic programming.</p>
+
+    <p>Skills</p>
+
+    <p>Native languages: Catalan and Spanish. English: Cambridge B2 (First Certificate). Strong command of C++ programming and 3D modeling with SolidWorks. Skilled in Photoshop and photo editing tools. Seventeen years of drawing experience, both traditional and digital. Self-taught musician: piano, guitar, and music production. Find my music on Spotify under the name xdamagre.</p>
+  </div>
+
+  <!-- CATALÀ -->
+  <div class="cv-col">
+    <div class="cv-lang">(ca)</div>
+
+    <p>Currículum Vitae</p>
+
+    <p>David Martínez Gregorio. 637 22 10 84. <a href="mailto:xdamagre@gmail.com">xdamagre@gmail.com</a>. Sabadell, Barcelona, Catalunya. <a href="https://instagram.com/xdamagre" target="_blank">@xdamagre</a>. Nascut el 10.02.2006.</p>
+
+    <p>Estudiant d'Enginyeria en Disseny Industrial i Desenvolupament del Producte a la UPC, amb experiència en disseny gràfic i creació digital. Destaco per la meva creativitat i capacitat per resoldre problemes. Interessat en el desenvolupament de productes, disseny 3D, disseny gràfic i la integració de la tecnologia en els processos creatius.</p>
+
+    <p>Educació</p>
+
+    <p>2024 — present. Enginyeria en Disseny Industrial i Desenvolupament del Producte, Universitat Politècnica de Catalunya (UPC). Adquisició de coneixements en disseny de producte, modelatge 3D, innovació i desenvolupament sostenible, amb un fort component tècnic i creatiu.</p>
+
+    <p>2022 — 2024. Batxillerat Tecnològic, Sagrada Família Sabadell. Matemàtiques aplicades, dibuix tècnic i reptes científics. Nota mitjana final: 9,25/10. Nota d'accés a la universitat: 12,854/14.</p>
+
+    <p>Experiència laboral</p>
+
+    <p>2020 — 2023. Concept Artist i Dissenyador Gràfic Internacional, Freelance. Disseny corporatiu, creació d'art digital i concept art per a videojocs. Clients d'Espanya, Llatinoamèrica i els Estats Units.</p>
+
+    <p>2023. Organitzador Auxiliar en Esdeveniments Esportius, JAS Joventut Atlètica de Sabadell. Organització de competicions d'atletisme. Muntatge i desmuntatge, control d'accés de premsa i atenció al públic.</p>
+
+    <p>2024 — present. Professor i Instructor de Robòtica Educativa, TbKids Sant Cugat. Professor de tecnologia per a infants. Tallers educatius amb LEGO Mindstorms EV3 i programació per blocs. Desenvolupament d'habilitats STEAM mitjançant projectes pràctics i creatius. Ensenyament de Roblox Studio i Minecraft com a eines de creació de videojocs i programació bàsica.</p>
+
+    <p>Habilitats</p>
+
+    <p>Idiomes natius: català i espanyol. Anglès: Cambridge B2 (First Certificate). Domini de la programació en C++ i el modelatge 3D amb SolidWorks. Experiència amb Photoshop i eines d'edició d'imatge. Disset anys d'experiència en dibuix, tant tradicional com digital. Músic autodidacte: piano, guitarra i producció musical. Troba la meva música a Spotify amb el nom xdamagre.</p>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projecte</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #111;
+      color: white;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+    }
+
+    header {
+      width: 100%;
+      height: 60px;
+      border-bottom: 1px solid white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+      color: white;
+      letter-spacing: -0.05em;
+    }
+
+    .left { font-size: 28px; letter-spacing: -0.04em; }
+    .right { font-size: 13px; cursor: pointer; }
+
+    .project-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      min-height: calc(100vh - 60px);
+    }
+
+    .project-image {
+      position: sticky;
+      top: 0;
+      height: calc(100vh - 60px);
+      overflow: hidden;
+    }
+
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .project-content {
+      padding: 60px 40px;
+      border-left: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .project-label {
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 72px);
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+      margin-bottom: 40px;
+      font-weight: 400;
+    }
+
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: white;
+      margin-bottom: 40px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.7);
+      max-width: 480px;
+      margin-bottom: 24px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 40px;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: white;
+      border: 1px solid white;
+      padding: 10px 20px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .back-btn:hover {
+      background: white;
+      color: #111;
+    }
+
+    @media (max-width: 700px) {
+      .project-wrap { grid-template-columns: 1fr; }
+      .project-image { position: relative; height: 50vw; }
+      .project-content { border-left: none; border-top: 1px solid rgba(255,255,255,0.2); padding: 40px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="left" onclick="history.back()" style="cursor:pointer">david martínez</div>
+  <div class="right" onclick="history.back()">← back</div>
+</header>
+
+<div class="project-wrap">
+  <div class="project-image">
+    <img id="proj-img" src="" alt="">
+  </div>
+  <div class="project-content">
+    <div class="project-label">Projecte</div>
+    <h1 id="proj-title"></h1>
+    <div class="divider"></div>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
+    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis.</p>
+  </div>
+</div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const title = params.get('title') || 'Projecte';
+  const img = params.get('img') || '';
+  document.getElementById('proj-title').textContent = title;
+  document.getElementById('proj-img').src = img;
+  document.title = title + ' — david martínez';
+</script>
+</body>
+</html>

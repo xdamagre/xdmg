@@ -5,7 +5,7 @@ const { Engine, Render, Runner, Bodies, Body, World, Constraint, Vector, Events 
 // ─────────────────────────────────────────────
 
 const CFG = {
-  avgShapes: 15,           // Nombre de formes (resultat serà avgShapes ± 2)
+  avgShapes: 20,           // Nombre de formes (resultat serà avgShapes ± 2)
   minSizeBase: 200,       // Mida mínima (px, per a pantalla 800px; s'escala)
   maxSizeBase: 300,       // Mida màxima
   chamfer: 0.5,          // Arrodoniment cantonades (0 = quadrat, 0.5 = molt rodó)
